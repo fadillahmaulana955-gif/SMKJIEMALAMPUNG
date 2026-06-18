@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK JIEMA LAMPUNG | Institusi Pendidikan Vokasi Premium</title>
+    <meta name="description" content="Website resmi SMK JIEMA Lampung. Mencetak generasi unggul, kompeten, dan siap kerja di era digital dengan fasilitas modern dan kurikulum standar industri.">
+    
+    <!-- Google Fonts: Poppins for premium look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#0F0F0F',
+                            dark: '#1a1a1a',
+                            red: '#B71C1C',
+                            redDark: '#801313',
+                            gold: '#D4AF37',
+                            goldLight: '#F3E5AB',
+                        }
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                        'hero-pattern': 'linear-gradient(to right bottom, rgba(15, 15, 15, 0.9), rgba(183, 28, 28, 0.4))',
+                        'gold-gradient': 'linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #AA8000 100%)',
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 0 20px rgba(212, 175, 55, 0.3)',
+                        'red-glow': '0 0 25px rgba(183, 28, 28, 0.4)',
+                        'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0F0F0F;
+            color: #e5e5e5;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0F0F0F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B71C1C;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .glass-nav {
+            background: rgba(15, 15, 15, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+
+        /* Text Gradients */
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #AA8000 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Scroll Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hover Effects */
+        .hover-card-premium {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .hover-card-premium:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(183, 28, 28, 0.2), 0 0 15px rgba(212, 175, 55, 0.2);
+            border-color: rgba(212, 175, 55, 0.5);
+        }
+
+        /* Animated Background Pattern */
+        .bg-grid-pattern {
+            background-image: linear-gradient(rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="antialiased bg-grid-pattern selection:bg-brand-red selection:text-white">
+
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="container mx-auto px-6 md:px-12 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-red to-brand-redDark flex items-center justify-center border border-brand-gold shadow-gold-glow transition-transform group-hover:scale-110">
+                    <i class="fa-solid fa-graduation-cap text-white text-xl"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold text-white tracking-wide leading-tight">SMK JIEMA</span>
+                    <span class="text-xs text-brand-gold tracking-widest uppercase">Lampung</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#beranda" class="text-sm font-medium text-gray-300 hover:text-brand-gold transition-colors">Beranda</a>
+                <a href="#profil" class="text-sm font-medium text-gray-300 hover:text-brand-gold transition-colors">Profil</a>
+                <a href="#program" class="text-sm font-medium text-gray-300 hover:text-brand-gold transition-colors">Program Keahlian</a>
+                <a href="#prestasi" class="text-sm font-medium text-gray-300 hover:text-brand-gold transition-colors">Prestasi</a>
+                <a href="#galeri" class="text-sm font-medium text-gray-300 hover:text-brand-gold transition-colors">Galeri</a>
+            </nav>
+
+            <!-- CTA & Mobile Toggle -->
+            <div class="flex items-center gap-4">
+                <button onclick="openPPDBModal()" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 text-sm font-bold text-brand-black bg-brand-gold hover:bg-brand-goldLight rounded-full transition-all shadow-gold-glow hover:scale-105">
+                    Daftar Sekarang
+                </button>
+                <button id="mobile-menu-btn" class="lg:hidden text-white hover:text-brand-gold focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full glass-nav border-t border-brand-gold/20 flex-col py-4 px-6 gap-4 shadow-xl">
+            <a href="#beranda" class="text-white hover:text-brand-gold py-2 border-b border-gray-800">Beranda</a>
+            <a href="#profil" class="text-white hover:text-brand-gold py-2 border-b border-gray-800">Profil</a>
+            <a href="#program" class="text-white hover:text-brand-gold py-2 border-b border-gray-800">Program Keahlian</a>
+            <a href="#prestasi" class="text-white hover:text-brand-gold py-2 border-b border-gray-800">Prestasi</a>
+            <a href="#galeri" class="text-white hover:text-brand-gold py-2 border-b border-gray-800">Galeri</a>
+            <button onclick="openPPDBModal()" class="text-center mt-2 px-6 py-3 text-sm font-bold text-brand-black bg-brand-gold rounded-full w-full">Daftar Sekarang</button>
+        </div>
+    </header>
+
+    <section id="beranda" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 bg-hero-pattern z-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-transparent z-0"></div>
+        <!-- Abstract Glowing Orbs -->
+        <div class="absolute top-1/4 -left-20 w-96 h-96 bg-brand-red rounded-full mix-blend-screen filter blur-[100px] opacity-20 animate-pulse"></div>
+        <div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-brand-gold rounded-full mix-blend-screen filter blur-[100px] opacity-10"></div>
+
+        <div class="container mx-auto px-6 md:px-12 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Text Content -->
+            <div class="max-w-2xl reveal">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-gold/30 bg-brand-gold/10 backdrop-blur-sm mb-6">
+                    <span class="w-2 h-2 rounded-full bg-brand-gold animate-ping"></span>
+                    <span class="text-xs font-medium text-brand-gold uppercase tracking-wider">Penerimaan Siswa Baru 2026/2027 Dibuka</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+                    MENCETAK GENERASI <br>
+                    <span class="text-gradient-gold">UNGGUL, Kompeten</span> & <br>
+                    Siap Kerja di Era Digital
+                </h1>
+                <p class="text-lg text-gray-400 mb-8 leading-relaxed">
+                    SMK JIEMA Lampung hadir dengan fasilitas modern, kurikulum berbasis industri, dan tenaga pendidik profesional untuk mewujudkan masa depan gemilang bagi setiap siswa.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button onclick="openPPDBModal()" class="px-8 py-4 rounded-full bg-gradient-to-r from-brand-red to-brand-redDark text-white font-semibold hover:shadow-red-glow transition-all hover:-translate-y-1 flex items-center gap-2">
+                        Daftar PPDB <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                    <a href="#profil" class="px-8 py-4 rounded-full border border-gray-600 hover:border-brand-gold text-white font-semibold hover:bg-brand-gold/10 transition-all flex items-center gap-2">
+                        <i class="fa-regular fa-circle-play text-brand-gold"></i> Lihat Video Profil
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Image / Graphic -->
+            <div class="relative hidden lg:block reveal" style="transition-delay: 0.2s;">
+                <div class="relative rounded-2xl overflow-hidden glass p-2 shadow-2xl border border-brand-gold/20 transform rotate-3 hover:rotate-0 transition-transform duration-500">
+                    <!-- Placeholder Image (Using placehold.co to represent high-quality school photo) -->
+                    <img id="hero-img" src="https://placehold.co/600x700/1a1a1a/D4AF37?text=Foto+Gedung+Utama+\nSMK+JIEMA+Premium" alt="Gedung SMK JIEMA" class="w-full h-auto rounded-xl object-cover opacity-80 mix-blend-lighten transition-all duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-black/80 to-transparent rounded-xl"></div>
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -left-6 glass px-6 py-4 rounded-xl flex items-center gap-4 animate-bounce" style="animation-duration: 3s;">
+                        <div class="bg-brand-gold/20 p-3 rounded-full">
+                            <i class="fa-solid fa-award text-brand-gold text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-white font-bold text-lg">Akreditasi A</p>
+                            <p class="text-xs text-gray-400">Institusi Terpercaya</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-20 -mt-10 md:-mt-20 container mx-auto px-6 md:px-12">
+        <div class="glass rounded-2xl p-8 grid grid-cols-2 md:grid-cols-4 gap-6 divide-x divide-brand-gold/10">
+            <div class="text-center px-4 reveal">
+                <h3 class="text-4xl font-bold text-gradient-gold mb-2 counter" data-target="1500">0</h3>
+                <p class="text-sm text-gray-400 uppercase tracking-wider">Siswa Aktif</p>
+            </div>
+            <div class="text-center px-4 reveal" style="transition-delay: 0.1s;">
+                <h3 class="text-4xl font-bold text-gradient-gold mb-2 counter" data-target="85">0</h3>
+                <p class="text-sm text-gray-400 uppercase tracking-wider">Guru Profesional</p>
+            </div>
+            <div class="text-center px-4 reveal" style="transition-delay: 0.2s;">
+                <h3 class="text-4xl font-bold text-gradient-gold mb-2 counter" data-target="6">0</h3>
+                <p class="text-sm text-gray-400 uppercase tracking-wider">Program Keahlian</p>
+            </div>
+            <div class="text-center px-4 reveal" style="transition-delay: 0.3s;">
+                <h3 class="text-4xl font-bold text-gradient-gold mb-2 counter" data-target="250">0</h3>
+                <p class="text-sm text-gray-400 uppercase tracking-wider">Mitra Industri</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="py-24 relative">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Image Grid -->
+                <div class="relative reveal">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://placehold.co/300x400/2a0808/e5e5e5?text=Lab+Komputer" alt="Fasilitas 1" class="rounded-2xl object-cover w-full h-64 mt-8 border border-brand-red/30 shadow-red-glow">
+                        <img src="https://placehold.co/300x400/1a1a1a/D4AF37?text=Perpustakaan" alt="Fasilitas 2" class="rounded-2xl object-cover w-full h-64 border border-brand-gold/30 shadow-gold-glow">
+                    </div>
+                    <!-- Decorative Element -->
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-brand-black rounded-full border border-brand-gold flex items-center justify-center shadow-2xl z-10">
+                        <i class="fa-solid fa-play text-brand-gold text-2xl ml-1"></i>
+                    </div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="reveal">
+                    <h4 class="text-brand-red font-semibold tracking-widest uppercase text-sm mb-2">Tentang Kami</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-white">Membangun Karakter,<br><span class="text-brand-gold">Menciptakan Pemimpin Masa Depan</span></h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed text-justify">
+                        SMK JIEMA Lampung didirikan dengan visi menjadi pusat keunggulan pendidikan vokasi yang menghasilkan lulusan berakhlak mulia, kompeten di bidangnya, dan memiliki daya saing global. Kami memadukan kurikulum nasional dengan standar industri terkini.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4 glass p-4 rounded-xl border border-gray-800">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-brand-red/20 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-bullseye text-brand-red"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1">Visi Misi Jelas</h4>
+                                <p class="text-sm text-gray-400">Berorientasi pada kualitas lulusan yang siap diserap dunia kerja maupun wirausaha.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 glass p-4 rounded-xl border border-gray-800">
+                            <div class="mt-1 w-10 h-10 rounded-full bg-brand-gold/20 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-handshake text-brand-gold"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-white font-semibold mb-1">Kemitraan Luas</h4>
+                                <p class="text-sm text-gray-400">Bekerjasama dengan ratusan perusahaan untuk menjamin program magang dan rekrutmen.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="inline-flex items-center gap-2 text-brand-gold font-medium hover:text-white transition-colors group">
+                        Pelajari Selengkapnya <i class="fa-solid fa-arrow-right transform group-hover:translate-x-2 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="program" class="py-24 bg-[#141414] relative border-t border-b border-brand-gold/5">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h4 class="text-brand-gold font-semibold tracking-widest uppercase text-sm mb-2">Program Keahlian</h4>
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">Pilihan Jurusan <span class="text-brand-red">Premium</span></h2>
+                <p class="text-gray-400">Kami menawarkan program studi yang dirancang khusus untuk memenuhi kebutuhan industri modern dengan fasilitas praktik berstandar internasional.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1: RPL -->
+                <div class="glass p-8 rounded-2xl border border-gray-800 hover-card-premium group reveal relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-brand-red/10 rounded-full blur-3xl group-hover:bg-brand-red/20 transition-colors"></div>
+                    <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-brand-red to-brand-redDark flex items-center justify-center mb-6 shadow-red-glow">
+                        <i class="fa-solid fa-laptop-code text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-gold transition-colors">Rekayasa Perangkat Lunak</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Mempelajari pengembangan aplikasi mobile, web, dan desktop dengan teknologi terkini (React, Node.js, Python).</p>
+                    <a href="#" class="text-sm font-semibold text-white group-hover:text-brand-gold flex items-center gap-2">
+                        Lihat Kurikulum <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2: TKJ -->
+                <div class="glass p-8 rounded-2xl border border-gray-800 hover-card-premium group reveal relative overflow-hidden" style="transition-delay: 0.1s;">
+                    <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-gray-700 to-gray-900 border border-brand-gold/50 flex items-center justify-center mb-6 shadow-gold-glow">
+                        <i class="fa-solid fa-network-wired text-2xl text-brand-gold"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-gold transition-colors">Teknik Komputer & Jaringan</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Fokus pada infrastruktur jaringan, keamanan siber (cybersecurity), cloud computing, dan administrasi server.</p>
+                    <a href="#" class="text-sm font-semibold text-white group-hover:text-brand-gold flex items-center gap-2">
+                        Lihat Kurikulum <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3: DKV -->
+                <div class="glass p-8 rounded-2xl border border-gray-800 hover-card-premium group reveal relative overflow-hidden" style="transition-delay: 0.2s;">
+                    <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-purple-900 to-black border border-purple-500/30 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-pen-nib text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-gold transition-colors">Desain Komunikasi Visual</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Mengasah kreativitas dalam desain grafis, animasi 2D/3D, videografi, dan branding digital untuk industri kreatif.</p>
+                    <a href="#" class="text-sm font-semibold text-white group-hover:text-brand-gold flex items-center gap-2">
+                        Lihat Kurikulum <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                 <!-- Card 4: Akuntansi -->
+                 <div class="glass p-8 rounded-2xl border border-gray-800 hover-card-premium group reveal relative overflow-hidden">
+                    <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-green-900 to-black border border-green-500/30 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-chart-line text-2xl text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3 group-hover:text-brand-gold transition-colors">Akuntansi & Keuangan</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Sistem informasi akuntansi, perpajakan modern, dan pengelolaan keuangan berbasis software standar industri.</p>
+                    <a href="#" class="text-sm font-semibold text-white group-hover:text-brand-gold flex items-center gap-2">
+                        Lihat Kurikulum <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+                
+                <!-- Call to action card -->
+                <div class="md:col-span-2 lg:col-span-2 p-8 rounded-2xl border border-brand-red/30 bg-gradient-to-br from-brand-redDark/40 to-transparent flex flex-col justify-center items-center text-center reveal" style="transition-delay: 0.3s;">
+                    <h3 class="text-2xl font-bold text-white mb-2">Masih Ragu Memilih Jurusan?</h3>
+                    <p class="text-gray-300 mb-6 max-w-lg">Konsultasikan minat dan bakat Anda dengan guru bimbingan konseling kami untuk menentukan jalur karir terbaik.</p>
+                    <a href="#" class="px-6 py-3 rounded-full bg-brand-gold text-brand-black font-bold hover:bg-white transition-colors">
+                        Konsultasi Gratis
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 relative overflow-hidden">
+        <div class="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-l from-brand-red/5 to-transparent -z-10"></div>
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <h4 class="text-brand-gold font-semibold tracking-widest uppercase text-sm mb-2">Keunggulan Utama</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-8 text-white">Mengapa Memilih <br><span class="text-brand-red">SMK JIEMA Lampung?</span></h2>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4 group">
+                            <div class="w-12 h-12 rounded-lg bg-gray-900 border border-gray-700 flex items-center justify-center shrink-0 group-hover:border-brand-gold transition-colors">
+                                <i class="fa-solid fa-industry text-gray-400 group-hover:text-brand-gold transition-colors"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white mb-1">Kurikulum Standar Industri</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Materi pembelajaran disinkronisasi langsung dengan kebutuhan riil perusahaan (Link & Match).</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 group">
+                            <div class="w-12 h-12 rounded-lg bg-gray-900 border border-gray-700 flex items-center justify-center shrink-0 group-hover:border-brand-gold transition-colors">
+                                <i class="fa-solid fa-certificate text-gray-400 group-hover:text-brand-gold transition-colors"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white mb-1">Sertifikasi Kompetensi</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Lulusan dibekali sertifikat keahlian dari BNSP dan lembaga internasional (MikroTik, Cisco, Adobe).</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 group">
+                            <div class="w-12 h-12 rounded-lg bg-gray-900 border border-gray-700 flex items-center justify-center shrink-0 group-hover:border-brand-gold transition-colors">
+                                <i class="fa-solid fa-building-user text-gray-400 group-hover:text-brand-gold transition-colors"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-semibold text-white mb-1">Bursa Kerja Khusus (BKK)</h4>
+                                <p class="text-sm text-gray-400 leading-relaxed">Penyaluran kerja aktif bagi alumni ke berbagai perusahaan multinasional dan BUMN.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative reveal">
+                    <div class="glass p-2 rounded-2xl">
+                        <!-- Abstract composite image representation -->
+                        <div class="aspect-square bg-gradient-to-tr from-gray-900 to-black rounded-xl border border-gray-800 relative overflow-hidden flex items-center justify-center">
+                            <div class="absolute inset-0 opacity-20" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23d4af37\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+                            
+                            <div class="text-center p-8 z-10 relative">
+                                <i class="fa-solid fa-quote-left text-4xl text-brand-red/50 mb-4 block"></i>
+                                <p class="text-xl italic font-light text-gray-300 mb-6">"Lulusan SMK JIEMA memiliki etos kerja yang tinggi dan kompetensi teknis yang sangat sesuai dengan kebutuhan industri kami."</p>
+                                <div class="flex items-center justify-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-gray-700"></div>
+                                    <div class="text-left">
+                                        <h5 class="text-white font-semibold text-sm">Bpk. Hendra Wijaya</h5>
+                                        <p class="text-brand-gold text-xs">HR Director - PT Tech Nusantara</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="py-24 bg-brand-black">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div class="max-w-2xl">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Galeri & <span class="text-brand-gold">Prestasi</span></h2>
+                    <p class="text-gray-400">Momen-momen berharga dan pencapaian gemilang siswa-siswi kami dalam berbagai kompetisi tingkat nasional.</p>
+                </div>
+                <a href="#" class="mt-6 md:mt-0 px-6 py-2 border border-brand-gold text-brand-gold rounded-full hover:bg-brand-gold hover:text-black transition-colors">Lihat Semua</a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+                <!-- Item 1 (Large) -->
+                <div class="col-span-2 row-span-2 relative group overflow-hidden rounded-xl reveal">
+                    <img src="https://placehold.co/800x600/1a1a1a/e5e5e5?text=Juara+1+LKS+Nasional" alt="Prestasi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 transform translate-y-4 group-hover:translate-y-0 transition-transform">
+                        <span class="bg-brand-red text-white text-xs font-bold px-3 py-1 rounded-full mb-2 inline-block">Nasional</span>
+                        <h3 class="text-xl font-bold text-white">Juara 1 LKS Web Technologies</h3>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="relative group overflow-hidden rounded-xl reveal" style="transition-delay: 0.1s;">
+                    <img src="https://placehold.co/400x400/2a0808/e5e5e5?text=Kegiatan+Praktek" alt="Galeri" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <i class="fa-solid fa-magnifying-glass-plus text-brand-gold text-3xl"></i>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="relative group overflow-hidden rounded-xl reveal" style="transition-delay: 0.2s;">
+                    <img src="https://placehold.co/400x400/1a1a1a/D4AF37?text=Kunjungan+Industri" alt="Galeri" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <i class="fa-solid fa-magnifying-glass-plus text-brand-gold text-3xl"></i>
+                    </div>
+                </div>
+                <!-- Item 4 (Wide) -->
+                <div class="col-span-2 relative group overflow-hidden rounded-xl reveal" style="transition-delay: 0.3s;">
+                    <img src="https://placehold.co/800x400/2a0808/D4AF37?text=Upacara+Kelulusan" alt="Galeri" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                     <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/50 to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="text-lg font-bold text-white">Wisuda Angkatan XII</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ppdb" class="py-20 relative border-y border-brand-red/20">
+        <!-- Dramatic Red Background -->
+        <div class="absolute inset-0 bg-brand-redDark z-0"></div>
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'%23000000\' fill-opacity=\'0.2\' fill-rule=\'evenodd\'%3E%3Ccircle cx=\'3\' cy=\'3\' r=\'3\'/%3E%3Ccircle cx=\'13\' cy=\'13\' r=\'3\'/%3E%3C/g%3E%3C/svg%3E')] z-0 mix-blend-multiply"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-black via-transparent to-brand-black z-0"></div>
+
+        <div class="container mx-auto px-6 md:px-12 relative z-10 text-center">
+            <h2 class="text-3xl md:text-5xl font-black text-white mb-6 uppercase tracking-wider reveal">Bergabunglah Menjadi <br><span class="text-brand-gold">Generasi Pemenang</span></h2>
+            <p class="text-gray-300 max-w-2xl mx-auto mb-10 text-lg reveal" style="transition-delay: 0.1s;">Penerimaan Peserta Didik Baru (PPDB) Tahun Ajaran 2026/2027 telah dibuka. Kuota terbatas untuk setiap program keahlian. Amankan kursi Anda sekarang.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4 reveal" style="transition-delay: 0.2s;">
+                <button onclick="openPPDBModal()" class="px-8 py-4 bg-brand-gold text-brand-black font-bold rounded-full hover:bg-white transition-all shadow-gold-glow text-lg">
+                    <i class="fa-solid fa-pen-to-square mr-2"></i> Isi Formulir PPDB Online
+                </button>
+                <a href="#" class="px-8 py-4 bg-transparent border-2 border-white text-white font-bold rounded-full hover:bg-white hover:text-brand-redDark transition-all text-lg">
+                    <i class="fa-solid fa-download mr-2"></i> Unduh Brosur
+                </a>
+            </div>
+            
+            <div class="mt-8 flex justify-center items-center gap-6 text-sm text-gray-300 reveal" style="transition-delay: 0.3s;">
+                <span class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-gold"></i> Pendaftaran Mudah</span>
+                <span class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-gold"></i> Tes Online Terpadu</span>
+                <span class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-gold"></i> Bebas Uang Gedung*</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#0a0a0a] pt-20 pb-10 border-t border-gray-800 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-black via-brand-gold to-brand-black"></div>
+        
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Col -->
+                <div>
+                    <a href="#" class="flex items-center gap-3 mb-6">
+                        <div class="w-8 h-8 rounded-full bg-brand-red flex items-center justify-center border border-brand-gold">
+                            <i class="fa-solid fa-graduation-cap text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold text-white">SMK JIEMA</span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Mewujudkan lembaga pendidikan vokasi tingkat menengah yang bermutu tinggi, berwawasan global, dan berlandaskan iman serta takwa.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-400 hover:text-brand-gold hover:border-brand-gold transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-400 hover:text-brand-gold hover:border-brand-gold transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-900 border border-gray-800 flex items-center justify-center text-gray-400 hover:text-brand-gold hover:border-brand-gold transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links Col 1 -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 relative inline-block">
+                        Tautan Cepat
+                        <span class="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-brand-red"></span>
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Profil Sekolah</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Visi & Misi</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Berita & Pengumuman</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Karir & Alumni (BKK)</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Fasilitas Kampus</a></li>
+                    </ul>
+                </div>
+
+                <!-- Links Col 2 -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 relative inline-block">
+                        Layanan Akademik
+                        <span class="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-brand-gold"></span>
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Portal Siswa (E-Learning)</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Sistem Informasi Akademik</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Perpustakaan Digital</a></li>
+                        <li><a href="#" class="text-gray-400 text-sm hover:text-brand-gold transition-colors block">Kalender Akademik</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Col -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 relative inline-block">
+                        Hubungi Kami
+                        <span class="absolute -bottom-2 left-0 w-1/2 h-0.5 bg-brand-red"></span>
+                    </h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-brand-gold mt-1"></i>
+                            <span class="text-gray-400 text-sm">Jl. Pendidikan No. 123, Bandar Lampung, Provinsi Lampung, 35111</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-brand-gold"></i>
+                            <span class="text-gray-400 text-sm">(0721) 123-4567</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-brand-gold"></i>
+                            <span class="text-gray-400 text-sm">info@smkjiema-lampung.sch.id</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-xs">
+                    &copy; 2026 SMK JIEMA Lampung. All rights reserved.
+                </p>
+                <div class="flex gap-4 text-xs text-gray-500">
+                    <button onclick="checkLoginAdmin()" class="hover:text-brand-gold transition-colors font-bold"><i class="fa-solid fa-lock mr-1"></i> Admin Login</button>
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- APLIKASI: Modal Login Admin -->
+    <div id="login-modal" class="fixed inset-0 z-[150] hidden items-center justify-center opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-md" onclick="closeLoginModal()"></div>
+        <div class="relative glass border border-brand-gold/30 p-8 rounded-2xl w-full max-w-sm mx-4 shadow-gold-glow transform scale-95 transition-transform duration-300" id="login-modal-content">
+            <button onclick="closeLoginModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-times text-xl"></i>
+            </button>
+            <div class="text-center mb-6">
+                <div class="w-16 h-16 rounded-full bg-brand-red flex items-center justify-center border border-brand-gold mx-auto mb-4">
+                    <i class="fa-solid fa-user-shield text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white">Login Admin</h3>
+                <p class="text-gray-400 text-xs mt-1">Masukkan kredensial Anda</p>
+            </div>
+            
+            <form id="login-form" onsubmit="handleLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-medium text-gray-300 mb-1">Username</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-user absolute left-3 top-3 text-gray-500"></i>
+                        <input type="text" id="login-username" required class="w-full bg-gray-900 border border-gray-700 rounded-lg pl-10 pr-4 py-2.5 text-white focus:outline-none focus:border-brand-gold transition-colors" placeholder="admin">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-medium text-gray-300 mb-1">Password</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-lock absolute left-3 top-3 text-gray-500"></i>
+                        <input type="password" id="login-password" required class="w-full bg-gray-900 border border-gray-700 rounded-lg pl-10 pr-4 py-2.5 text-white focus:outline-none focus:border-brand-gold transition-colors" placeholder="admin123">
+                    </div>
+                </div>
+                <p id="login-error" class="text-brand-red text-xs hidden text-center font-medium">Username atau password salah!</p>
+                <button type="submit" class="w-full bg-brand-gold text-brand-black font-bold py-3 rounded-lg hover:bg-white transition-all mt-6 shadow-gold-glow">
+                    Masuk
+                </button>
+            </form>
+            <div class="mt-4 text-center text-xs text-gray-500">
+                <p>Gunakan Username: <strong class="text-brand-gold">admin</strong></p>
+                <p>Password: <strong class="text-brand-gold">admin123</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- APLIKASI: Modal PPDB -->
+    <div id="ppdb-modal" class="fixed inset-0 z-[100] hidden items-center justify-center opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closePPDBModal()"></div>
+        <div class="relative glass border border-brand-gold/30 p-8 rounded-2xl w-full max-w-lg mx-4 shadow-2xl transform scale-95 transition-transform duration-300" id="ppdb-modal-content">
+            <button onclick="closePPDBModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white">
+                <i class="fa-solid fa-times text-xl"></i>
+            </button>
+            <h3 class="text-2xl font-bold text-white mb-2">Formulir Pendaftaran</h3>
+            <p class="text-gray-400 text-sm mb-6">Lengkapi data diri Anda untuk mendaftar di SMK JIEMA Lampung.</p>
+            
+            <form id="ppdb-form" onsubmit="handlePPDBSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">Nama Lengkap</label>
+                    <input type="text" id="ppdb-nama" required class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">Asal Sekolah (SMP/MTs)</label>
+                    <input type="text" id="ppdb-asal" required class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">Nomor WhatsApp</label>
+                    <input type="tel" id="ppdb-wa" required class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">Pilihan Jurusan</label>
+                    <select id="ppdb-jurusan" required class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-brand-gold focus:ring-1 focus:ring-brand-gold transition-colors appearance-none">
+                        <option value="">Pilih Jurusan...</option>
+                        <option value="Rekayasa Perangkat Lunak">Rekayasa Perangkat Lunak</option>
+                        <option value="Teknik Komputer & Jaringan">Teknik Komputer & Jaringan</option>
+                        <option value="Desain Komunikasi Visual">Desain Komunikasi Visual</option>
+                        <option value="Akuntansi & Keuangan">Akuntansi & Keuangan</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-brand-red to-brand-redDark text-white font-bold py-3 rounded-lg hover:shadow-red-glow transition-all mt-4">
+                    Kirim Pendaftaran
+                </button>
+            </form>
+            
+            <!-- Success Message (Hidden by default) -->
+            <div id="ppdb-success" class="hidden text-center py-8">
+                <div class="w-16 h-16 bg-green-500/20 text-green-500 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <h4 class="text-xl font-bold text-white mb-2">Pendaftaran Berhasil!</h4>
+                <p class="text-gray-400 text-sm">Terima kasih, data Anda telah kami terima. Tim kami akan segera menghubungi Anda via WhatsApp.</p>
+                <button onclick="closePPDBModal()" class="mt-6 px-6 py-2 bg-gray-800 text-white rounded-lg hover:bg-gray-700 transition-colors">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- APLIKASI: Dashboard Admin -->
+    <div id="admin-dashboard" class="fixed inset-0 z-[200] hidden bg-[#0a0a0a] overflow-hidden flex flex-col">
+        <!-- Admin Header -->
+        <header class="bg-brand-black border-b border-gray-800 py-4 px-6 md:px-12 flex justify-between items-center z-10 shrink-0">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-gold flex items-center justify-center">
+                    <i class="fa-solid fa-cogs text-brand-black text-xl"></i>
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold text-white">JIEMA CMS</h2>
+                    <span class="text-xs text-brand-gold">Content Management System</span>
+                </div>
+            </div>
+            <button onclick="handleLogout()" class="px-4 py-2 border border-gray-700 text-gray-300 rounded-lg hover:bg-brand-red hover:text-white hover:border-brand-red transition-all flex items-center gap-2">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i> Keluar
+            </button>
+        </header>
+
+        <!-- Admin Content Area -->
+        <div class="flex flex-1 overflow-hidden">
+            <!-- Sidebar -->
+            <div class="w-64 bg-gray-900 border-r border-gray-800 hidden md:block overflow-y-auto shrink-0">
+                <div class="p-6">
+                    <p class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-4">Menu Utama</p>
+                    <nav class="space-y-2">
+                        <button onclick="switchAdminTab('ppdb')" id="tab-btn-ppdb" class="w-full flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg bg-brand-gold/10 text-brand-gold transition-colors">
+                            <i class="fa-solid fa-users"></i> Data Pendaftar PPDB
+                        </button>
+                        <button onclick="switchAdminTab('settings')" id="tab-btn-settings" class="w-full flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg text-gray-400 hover:bg-gray-800 hover:text-white transition-colors">
+                            <i class="fa-solid fa-image"></i> Pengaturan Tampilan
+                        </button>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="flex-1 overflow-y-auto p-6 md:px-12 py-8 bg-[#0a0a0a]">
+                
+                <!-- TAB 1: DATA PPDB -->
+                <div id="admin-tab-ppdb" class="block">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                        <!-- Stats Card -->
+                        <div class="glass p-6 rounded-xl border border-gray-800">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-gray-400 text-sm mb-1">Total Pendaftar PPDB</p>
+                                    <h3 class="text-3xl font-bold text-brand-gold" id="stat-total">0</h3>
+                                </div>
+                                <div class="w-10 h-10 rounded-lg bg-brand-gold/10 flex items-center justify-center">
+                                    <i class="fa-solid fa-users text-brand-gold"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="glass p-6 rounded-xl border border-gray-800">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-gray-400 text-sm mb-1">Pendaftar RPL</p>
+                                    <h3 class="text-3xl font-bold text-white" id="stat-rpl">0</h3>
+                                </div>
+                                <div class="w-10 h-10 rounded-lg bg-blue-500/10 flex items-center justify-center">
+                                    <i class="fa-solid fa-laptop-code text-blue-500"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="glass p-6 rounded-xl border border-gray-800">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-gray-400 text-sm mb-1">Pendaftar Hari Ini</p>
+                                    <h3 class="text-3xl font-bold text-brand-red" id="stat-today">0</h3>
+                                </div>
+                                <div class="w-10 h-10 rounded-lg bg-brand-red/10 flex items-center justify-center">
+                                    <i class="fa-solid fa-calendar-day text-brand-red"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data Table -->
+                    <div class="glass rounded-xl border border-gray-800 overflow-hidden">
+                        <div class="px-6 py-4 border-b border-gray-800 flex justify-between items-center">
+                            <h3 class="text-lg font-bold text-white">Data Pendaftar PPDB Terbaru</h3>
+                            <button onclick="renderAdminTable()" class="text-brand-gold hover:text-white text-sm"><i class="fa-solid fa-rotate-right"></i> Refresh</button>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-gray-900/50 text-gray-400 text-sm">
+                                        <th class="py-3 px-6 font-medium">Tanggal</th>
+                                        <th class="py-3 px-6 font-medium">Nama Lengkap</th>
+                                        <th class="py-3 px-6 font-medium">Asal Sekolah</th>
+                                        <th class="py-3 px-6 font-medium">Jurusan</th>
+                                        <th class="py-3 px-6 font-medium">No. WA</th>
+                                        <th class="py-3 px-6 font-medium">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-table-body" class="text-sm text-gray-300 divide-y divide-gray-800/50">
+                                    <!-- Data will be injected here via JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                        <div id="admin-empty-state" class="hidden p-8 text-center text-gray-500">
+                            <i class="fa-solid fa-folder-open text-4xl mb-3 opacity-50"></i>
+                            <p>Belum ada data pendaftar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: SETTINGS (CMS) -->
+                <div id="admin-tab-settings" class="hidden">
+                    <div class="mb-6">
+                        <h3 class="text-2xl font-bold text-white mb-2">Pengaturan Tampilan</h3>
+                        <p class="text-gray-400 text-sm">Ubah gambar dan konten utama website Anda secara langsung dari sini.</p>
+                    </div>
+
+                    <div class="glass rounded-xl border border-gray-800 p-6 md:p-8 max-w-3xl">
+                        <form id="cms-settings-form" onsubmit="saveWebSettings(event)" class="space-y-6">
+                            
+                            <!-- Hero Image Setting -->
+                            <div class="border border-gray-700 p-5 rounded-lg bg-gray-900/50">
+                                <label class="block text-sm font-bold text-white mb-2 flex items-center gap-2">
+                                    <i class="fa-solid fa-image text-brand-gold"></i> Foto Utama (Hero Image)
+                                </label>
+                                <p class="text-xs text-gray-400 mb-4">Ubah gambar gedung sekolah di halaman paling atas. Masukkan Link/URL gambar yang valid.</p>
+                                
+                                <div class="flex flex-col gap-3">
+                                    <input type="url" id="cms-hero-img" class="w-full bg-black border border-gray-700 rounded-lg px-4 py-3 text-white text-sm focus:outline-none focus:border-brand-gold" placeholder="https://contoh.com/gambar-gedung.jpg" required>
+                                    
+                                    <div class="flex items-center gap-4">
+                                        <div class="w-24 h-24 rounded-lg overflow-hidden border border-gray-700 bg-black shrink-0">
+                                            <img id="cms-hero-preview" src="" class="w-full h-full object-cover" alt="Preview">
+                                        </div>
+                                        <div class="text-xs text-gray-500">
+                                            Preview Gambar Saat Ini.<br>Rekomendasi ukuran: Minimal 600x700 pixel.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-end pt-4 border-t border-gray-800">
+                                <button type="submit" class="px-6 py-3 bg-brand-gold text-brand-black font-bold rounded-lg hover:bg-white transition-all shadow-gold-glow flex items-center gap-2">
+                                    <i class="fa-solid fa-save"></i> Simpan Perubahan
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Notifikasi Sukses Simpan -->
+                        <div id="cms-success-msg" class="hidden mt-4 p-4 rounded-lg bg-green-500/20 border border-green-500/50 text-green-500 flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-xl"></i>
+                            <span class="text-sm font-medium">Pengaturan berhasil disimpan! Website telah diperbarui.</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Mobile Bottom Nav for Admin -->
+        <div class="md:hidden flex bg-gray-900 border-t border-gray-800 shrink-0">
+            <button onclick="switchAdminTab('ppdb')" id="mob-tab-btn-ppdb" class="flex-1 py-3 text-brand-gold border-t-2 border-brand-gold text-sm font-medium flex flex-col items-center justify-center gap-1">
+                <i class="fa-solid fa-users"></i> PPDB
+            </button>
+            <button onclick="switchAdminTab('settings')" id="mob-tab-btn-settings" class="flex-1 py-3 text-gray-500 border-t-2 border-transparent text-sm font-medium flex flex-col items-center justify-center gap-1">
+                <i class="fa-solid fa-image"></i> Tampilan
+            </button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                menu.classList.toggle('flex');
+            });
+
+            // Navbar Glass Effect on Scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('glass-nav');
+                    navbar.classList.remove('bg-transparent', 'py-4');
+                    navbar.classList.add('py-2');
+                } else {
+                    navbar.classList.remove('glass-nav', 'py-2');
+                    navbar.classList.add('bg-transparent', 'py-4');
+                }
+            });
+
+            // Intersection Observer for Fade/Slide Up Animations
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const revealObserver = new IntersectionObserver(function(entries, observer) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    }
+                    entry.target.classList.add('active');
+                    
+                    // Trigger Counter Animation if it has the class
+                    const counters = entry.target.querySelectorAll('.counter');
+                    if(counters.length > 0) {
+                        counters.forEach(counter => {
+                            const target = +counter.getAttribute('data-target');
+                            const duration = 2000; // ms
+                            const increment = target / (duration / 16); // 60fps
+                            let current = 0;
+
+                            const updateCounter = () => {
+                                current += increment;
+                                if (current < target) {
+                                    counter.innerText = Math.ceil(current) + (target > 1000 ? '+' : '');
+                                    requestAnimationFrame(updateCounter);
+                                } else {
+                                    counter.innerText = target + (target > 1000 ? '+' : '');
+                                }
+                            };
+                            updateCounter();
+                            // Prevent re-animating
+                            counter.classList.remove('counter'); 
+                        });
+                    }
+                    
+                    observer.unobserve(entry.target);
+                });
+            }, revealOptions);
+
+            revealElements.forEach(el => {
+                revealObserver.observe(el);
+            });
+
+            // TERAPKAN PENGATURAN WEBSITE SAAT HALAMAN DIMUAT
+            applyWebSettings();
+        });
+
+        // ==========================================
+        // LOGIKA APLIKASI (STATE & INTERAKTIVITAS)
+        // ==========================================
+        
+        // State Management
+        let ppdbData = JSON.parse(localStorage.getItem('smkjiema_ppdb')) || [];
+        
+        // Default Settings
+        const defaultSettings = {
+            heroImgUrl: 'https://placehold.co/600x700/1a1a1a/D4AF37?text=Foto+Gedung+Utama+\nSMK+JIEMA+Premium'
+        };
+        let webSettings = JSON.parse(localStorage.getItem('smkjiema_settings')) || defaultSettings;
+
+        // Menerapkan pengaturan ke UI
+        function applyWebSettings() {
+            const heroImgElement = document.getElementById('hero-img');
+            if(heroImgElement) {
+                heroImgElement.src = webSettings.heroImgUrl;
+            }
+        }
+
+        // --- Sistem Login Admin ---
+        const loginModal = document.getElementById('login-modal');
+        const loginModalContent = document.getElementById('login-modal-content');
+        
+        function checkLoginAdmin() {
+            const isLoggedIn = sessionStorage.getItem('admin_logged_in') === 'true';
+            if (isLoggedIn) {
+                openAdminDashboard();
+            } else {
+                openLoginModal();
+            }
+        }
+
+        function openLoginModal() {
+            document.getElementById('login-error').classList.add('hidden');
+            document.getElementById('login-form').reset();
+            loginModal.classList.remove('hidden');
+            setTimeout(() => {
+                loginModal.classList.remove('opacity-0');
+                loginModalContent.classList.remove('scale-95');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLoginModal() {
+            loginModal.classList.add('opacity-0');
+            loginModalContent.classList.add('scale-95');
+            setTimeout(() => {
+                loginModal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+
+        function handleLogin(e) {
+            e.preventDefault();
+            const user = document.getElementById('login-username').value;
+            const pass = document.getElementById('login-password').value;
+
+            // Kredensial Hardcode (Simulasi Login)
+            if (user === 'admin' && pass === 'admin123') {
+                sessionStorage.setItem('admin_logged_in', 'true');
+                closeLoginModal();
+                setTimeout(() => {
+                    openAdminDashboard();
+                }, 350);
+            } else {
+                document.getElementById('login-error').classList.remove('hidden');
+            }
+        }
+
+        function handleLogout() {
+            sessionStorage.removeItem('admin_logged_in');
+            closeAdminDashboard();
+            // Optional: beri notifikasi kecil atau biarkan keluar saja
+        }
+
+        // --- Modal PPDB ---
+        const modal = document.getElementById('ppdb-modal');
+        const modalContent = document.getElementById('ppdb-modal-content');
+        const ppdbForm = document.getElementById('ppdb-form');
+        const ppdbSuccess = document.getElementById('ppdb-success');
+
+        function openPPDBModal() {
+            // Reset form UI
+            ppdbForm.reset();
+            ppdbForm.classList.remove('hidden');
+            ppdbSuccess.classList.add('hidden');
+            
+            modal.classList.remove('hidden');
+            // Allow display block to apply before animating opacity
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+            }, 10);
+            
+            // Close mobile menu if open
+            document.getElementById('mobile-menu').classList.add('hidden');
+        }
+
+        function closePPDBModal() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        function handlePPDBSubmit(e) {
+            e.preventDefault();
+            
+            // Ambil data form
+            const newData = {
+                id: Date.now(),
+                tanggal: new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }),
+                nama: document.getElementById('ppdb-nama').value,
+                asalSekolah: document.getElementById('ppdb-asal').value,
+                whatsapp: document.getElementById('ppdb-wa').value,
+                jurusan: document.getElementById('ppdb-jurusan').value,
+                status: 'Menunggu Review'
+            };
+
+            // Simpan ke State & LocalStorage
+            ppdbData.unshift(newData); // Tambah di awal (paling atas)
+            localStorage.setItem('smkjiema_ppdb', JSON.stringify(ppdbData));
+
+            // Update UI Modal
+            ppdbForm.classList.add('hidden');
+            ppdbSuccess.classList.remove('hidden');
+        }
+
+        // --- Dashboard Admin & CMS ---
+        const adminDashboard = document.getElementById('admin-dashboard');
+
+        function openAdminDashboard() {
+            adminDashboard.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            
+            // Set Default Tab
+            switchAdminTab('ppdb');
+            
+            // Render PPDB Data
+            renderAdminTable();
+
+            // Populate CMS Form with Current Settings
+            document.getElementById('cms-hero-img').value = webSettings.heroImgUrl;
+            document.getElementById('cms-hero-preview').src = webSettings.heroImgUrl;
+            document.getElementById('cms-success-msg').classList.add('hidden');
+
+            // Tambahkan listener untuk live preview URL saat mengetik
+            document.getElementById('cms-hero-img').addEventListener('input', function(e) {
+                document.getElementById('cms-hero-preview').src = e.target.value;
+            });
+        }
+
+        function closeAdminDashboard() {
+            adminDashboard.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Tab Switcher Logic
+        function switchAdminTab(tabName) {
+            // Panels
+            const tabPPDB = document.getElementById('admin-tab-ppdb');
+            const tabSettings = document.getElementById('admin-tab-settings');
+            
+            // Desktop Buttons
+            const btnPPDB = document.getElementById('tab-btn-ppdb');
+            const btnSettings = document.getElementById('tab-btn-settings');
+
+            // Mobile Buttons
+            const mobBtnPPDB = document.getElementById('mob-tab-btn-ppdb');
+            const mobBtnSettings = document.getElementById('mob-tab-btn-settings');
+
+            // Reset all styles
+            tabPPDB.classList.add('hidden');
+            tabSettings.classList.add('hidden');
+            
+            btnPPDB.className = "w-full flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg text-gray-400 hover:bg-gray-800 hover:text-white transition-colors";
+            btnSettings.className = "w-full flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg text-gray-400 hover:bg-gray-800 hover:text-white transition-colors";
+            
+            mobBtnPPDB.className = "flex-1 py-3 text-gray-500 border-t-2 border-transparent text-sm font-medium flex flex-col items-center justify-center gap-1";
+            mobBtnSettings.className = "flex-1 py-3 text-gray-500 border-t-2 border-transparent text-sm font-medium flex flex-col items-center justify-center gap-1";
+
+            // Activate Selected
+            if(tabName === 'ppdb') {
+                tabPPDB.classList.remove('hidden');
+                tabPPDB.classList.add('block');
+                
+                btnPPDB.className = "w-full flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg bg-brand-gold/10 text-brand-gold transition-colors";
+                mobBtnPPDB.className = "flex-1 py-3 text-brand-gold border-t-2 border-brand-gold text-sm font-medium flex flex-col items-center justify-center gap-1";
+            } else if (tabName === 'settings') {
+                tabSettings.classList.remove('hidden');
+                tabSettings.classList.add('block');
+                
+                btnSettings.className = "w-full flex items-center gap-3 px-4 py-3 text-sm font-medium rounded-lg bg-brand-gold/10 text-brand-gold transition-colors";
+                mobBtnSettings.className = "flex-1 py-3 text-brand-gold border-t-2 border-brand-gold text-sm font-medium flex flex-col items-center justify-center gap-1";
+            }
+        }
+
+        // Menyimpan Pengaturan Web (CMS)
+        function saveWebSettings(e) {
+            e.preventDefault();
+            
+            const newHeroUrl = document.getElementById('cms-hero-img').value;
+            
+            // Simpan ke memory dan LocalStorage
+            webSettings.heroImgUrl = newHeroUrl;
+            localStorage.setItem('smkjiema_settings', JSON.stringify(webSettings));
+            
+            // Terapkan langsung ke UI
+            applyWebSettings();
+            
+            // Tampilkan pesan sukses
+            const successMsg = document.getElementById('cms-success-msg');
+            successMsg.classList.remove('hidden');
+            
+            // Sembunyikan pesan setelah 3 detik
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+            }, 3000);
+        }
+
+        function renderAdminTable() {
+            const tbody = document.getElementById('admin-table-body');
+            const emptyState = document.getElementById('admin-empty-state');
+            
+            // Update Statistik
+            document.getElementById('stat-total').innerText = ppdbData.length;
+            document.getElementById('stat-rpl').innerText = ppdbData.filter(d => d.jurusan.includes('Rekayasa')).length;
+            document.getElementById('stat-today').innerText = ppdbData.filter(d => d.tanggal === new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })).length;
+
+            tbody.innerHTML = '';
+
+            if (ppdbData.length === 0) {
+                emptyState.classList.remove('hidden');
+            } else {
+                emptyState.classList.add('hidden');
+                ppdbData.forEach(data => {
+                    const tr = document.createElement('tr');
+                    tr.className = 'hover:bg-gray-800/30 transition-colors';
+                    tr.innerHTML = `
+                        <td class="py-4 px-6 whitespace-nowrap">${data.tanggal}</td>
+                        <td class="py-4 px-6 font-medium text-white">${data.nama}</td>
+                        <td class="py-4 px-6">${data.asalSekolah}</td>
+                        <td class="py-4 px-6">
+                            <span class="px-2 py-1 bg-gray-800 rounded text-xs text-brand-gold border border-brand-gold/20">${data.jurusan}</span>
+                        </td>
+                        <td class="py-4 px-6">${data.whatsapp}</td>
+                        <td class="py-4 px-6">
+                            <span class="px-2 py-1 bg-yellow-500/10 text-yellow-500 rounded text-xs font-medium"><i class="fa-solid fa-clock mr-1"></i> ${data.status}</span>
+                        </td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            }
+        }
+    </script>
+</body>
+</html>
